@@ -7,6 +7,40 @@ Android application for real-time EEG visualization and analysis via Lab Streami
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material3-purple.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
+## Table of Contents
+
+- [Getting Started](#getting-started)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Project Structure](#project-structure)
+- [LSL Integration](#lsl-integration)
+- [Building](#building)
+- [Dependencies](#dependencies)
+- [Contributing](#contributing)
+- [License](#license)
+- [Related Projects](#related-projects)
+- [Version History](#version-history)
+- [Documentation](#documentation)
+- [Contact](#contact)
+
+## Getting Started
+
+**New to this app?** Here's what you need:
+
+1. **Device Requirements:** Android 8.0 (Oreo) or higher
+2. **Installation:** Follow the [Installation Guide](INSTALLATION.md) to build and install the APK
+3. **First Run:** Use the built-in "Simulated EEG" mode to test the app without hardware
+4. **UI Overview:** Check out the [UI Guide](UI_GUIDE.md) to see what each screen does
+5. **Connect Hardware:** Once familiar, connect to real EEG hardware via LSL
+
+**Quick Links:**
+- [Installation Instructions](INSTALLATION.md) - Detailed setup guide
+- [UI Guide](UI_GUIDE.md) - Visual overview of all screens
+- [Usage Instructions](#usage) - How to use the app (below)
+
 ## Features
 
 ### LSL Stream Connection
@@ -38,6 +72,8 @@ Same 5-criteria validation as desktop version:
 
 *Coming soon*
 
+**For detailed UI mockups and screen descriptions, see:** [UI_GUIDE.md](UI_GUIDE.md)
+
 ## Requirements
 
 - Android 8.0 (API 26) or higher
@@ -45,16 +81,39 @@ Same 5-criteria validation as desktop version:
 
 ## Installation
 
-### From Source
+### Quick Start
 
-1. Clone the repository:
+**Option 1: Android Studio (Recommended)**
+1. Clone the repository
+2. Open in Android Studio (Arctic Fox or newer)
+3. Connect your Android device (enable USB debugging) or start an emulator
+4. Click Run (▶️) or press Shift+F10
+
+**Option 2: Command Line**
 ```bash
+# Clone repository
 git clone https://github.com/YOUR_USERNAME/EEG-Workbench-Mobile.git
+cd EEG-Workbench-Mobile
+
+# Build debug APK
+./gradlew assembleDebug
+
+# APK will be at: app/build/outputs/apk/debug/app-debug.apk
+
+# Install on connected device
+adb install app/build/outputs/apk/debug/app-debug.apk
 ```
 
-2. Open in Android Studio (Arctic Fox or newer)
+### Detailed Installation Guide
 
-3. Sync Gradle and run on device/emulator
+**For comprehensive step-by-step instructions including:**
+- Prerequisites and requirements
+- Android Studio setup
+- Device preparation (USB debugging, emulator setup)
+- Building for release
+- Troubleshooting common issues
+
+**See:** [INSTALLATION.md](INSTALLATION.md)
 
 ### APK Download
 
@@ -176,6 +235,12 @@ MIT License - see [LICENSE](LICENSE)
   - Band power display
   - Cognitive metrics
   - EEG data validation
+
+## Documentation
+
+- **[INSTALLATION.md](INSTALLATION.md)** - Comprehensive installation guide with troubleshooting
+- **[UI_GUIDE.md](UI_GUIDE.md)** - Visual guide to all screens and UI components
+- **[README.md](README.md)** - This file (overview and quick start)
 
 ## Contact
 
